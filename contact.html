@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Afriyie Sneakers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="logo">👟 Afriyie Sneakers</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1>Contact Us on</h1>
+      <div class="contact-grid">
+        <div>
+          <h2>Visit Our Shop</h2>
+          <p>📍 Akim Oda, Eastern Region, Ghana</p>
+          <p>📞 <a href="tel:0246822604">0246822604</a></p>
+          <p>🕒 Mon - Sat: 6am - 8pm | Sun: 1pm - 6pm</p>
+        </div>
+
+        <form id="orderForm" novalidate>
+          <h2>Send an Order / Enquiry</h2>
+          <label for="name">Your Name:</label>
+          <input type="text" id="name" name="name" required placeholder="e.g. Ama Serwaa">
+          <label for="phone">Phone / WhatsApp:</label>
+          <input type="tel" id="phone" name="phone" required placeholder="e.g. 055 123 4567">
+          <label for="item">What do you want to buy?</label>
+          <select id="item" name="item" required>
+            <option value="">-- Choose an item --</option>
+            <option>Men's Sneakers</option>
+            <option>Women's Sneakers</option>
+            <option>Kids' Sneakers</option>
+          </select>
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Tell us size, quantity, delivery location..."></textarea>
+          <p id="formError" class="error" role="alert"></p>
+          <p id="formSuccess" class="success" role="status"></p>
+          <button type="submit" class="btn pink">Send Enquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Afriyie Sneakers</p>
+    <p><a href="index.html">Home</a> | <a href="shop.html">Shop</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</
