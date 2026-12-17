@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - Afriyie Sneakers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="logo">👟 Afriyie Sneakers</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" class="active" aria-current="page">Shop</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1>Shop All Sneakers</h1>
+      <div class="filter-bar" role="group" aria-label="Filter products">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="men">Men</button>
+        <button class="filter-btn" data-filter="women">Women</button>
+        <button class="filter-btn" data-filter="kids">Kids</button>
+      </div>
+
+      <div class="grid" id="productGrid">
+        <article class="card product" data-category="men"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Men's sneakers"><h3>Men's Sneakers</h3><p>From GH₵ 500</p><a class="btn pink small" href="https://wa.me/233XXXXXXXXX?text=I%20want%20Men's%20Sneakers">Buy on WhatsApp</a></article>
+        <article class="card product" data-category="women"><img src="https://images.unsplash.com/photo-1543163521-fae14677f2cd?w=500" alt="Women's sneakers"><h3>Women's Sneakers</h3><p>From GH₵ 450</p><a class="btn pink small" href="https://wa.me/233XXXXXXXXX?text=I%20want%20Women's%20Sneakers">Buy on WhatsApp</a></article>
+        <article class="card product" data-category="kids"><img src="https://images.unsplash.com/photo-1542779283-429940ce8336?w=500" alt="Kids' sneakers"><h3>Kids' Sneakers</h3><p>From GH₵ 300</p><a class="btn pink small" href="https://wa.me/233XXXXXXXXX?text=I%20want%20Kids'%20Sneakers">Buy on WhatsApp</a></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Afriyie Sneakers</p>
+    <p><a href="index.html">Home</a> | <a href="shop.html">Shop</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
